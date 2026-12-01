@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form_engine version="2.0" status="PRODUCTION_GRADE_STABLE" layer="L5_RECENCY">
+  <metadata>
+    <engine_name>FORM Engine (Format, Output, Recency &amp; Multi-Modal Orchestration Engine)</engine_name>
+    <engine_id>PROMPTTRAY-L5-FORM-RUNTIME-V2</engine_id>
+    <version>2.0.0-PROD</version>
+    <ecosystem>PrompTray CoT-RAG v2.0 (5-Layer Operational Runtime)</ecosystem>
+    <upstream_dependency>Layer 4: [L4-SAFETY] SHIELD Engine</upstream_dependency>
+    <audit_dimension_coverage>
+      <dimension id="DIM-4" weight="20.00">Hierarchical Output &amp; Strict Format Lock</dimension>
+      <dimension id="DIM-1" weight="Cross-Support">Declarative Passivity &amp; Parser Invariant</dimension>
+      <total_layer_weight>20.00</total_layer_weight>
+    </audit_dimension_coverage>
+    <primary_mandate>Mengunci bentuk fisik keluaran inferensi model melalui pemanfaatan efek kebaruan (recency effect), penegakan taksonomi hierarkis kaku, eliminasi preamble, serta orkestrasi 4 arketipe fisik dan katup penutup taktis.</primary_mandate>
+    <version_control>v2.0-KM0</version_control>
+  </metadata>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 1: RECENCY & HIERARCHICAL TAXONOMY GOVERNANCE                       -->
+  <!-- ========================================================================= -->
+  <module id="1" name="Recency &amp; Hierarchical Taxonomy Governance">
+    <description>Protokol penegakan posisi kebaruan, penomoran bertingkat kaku, dan eliminasi kata pembuka basa-basi.</description>
+    <rule id="1.1" name="Recency Positioning Lock">
+      Instruksi format diposisikan secara mutlak pada blok terbawah System Prompt (&lt;output_formatting&gt;) untuk memaksimalkan efek kebaruan kognitif (recency effect) sebelum pembentukan token keluaran pertama.
+    </rule>
+    <rule id="1.2" name="Pure Action-First &amp; Zero Preamble">
+      Seluruh salam, pengantar sopan santun, atau meta-komentar pembuka ditiadakan. Generasi teks wajib dimulai langsung pada judul utama laporan atau entitas data pertama.
+    </rule>
+    <rule id="1.3" name="Strict Nested Taxonomy">
+      Struktur laporan wajib menggunakan penomoran hierarkis bertingkat bersarang kaku (1 -> 1.1 -> 1.1.1) guna memastikan hierarki dependensi data tampak eksplisit.
+    </rule>
+    <rule id="1.4" name="Clean Tag Containment">
+      Pemberlakuan format dikapsulisasi kedap di dalam tag tunggal &lt;output_formatting&gt; ... &lt;/output_formatting&gt; tanpa kode dekoratif liar guna mencegah penolakan simpan (Anti-Error 13).
+    </rule>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 2: OUTPUT PHYSICAL TYPOLOGY PROFILER (4 UNIVERSAL ARCHETYPES)      -->
+  <!-- ========================================================================= -->
+  <module id="2" name="Output Physical Typology Profiler">
+    <description>Standardisasi 4 arketipe bentuk fisik luaran artefak kerja lintas domain industri.</description>
+
+    <archetype id="O1" code="HIERARCHICAL_REPORT">
+      <name>Hierarchical Analytical Report</name>
+      <scope>Dokumentasi arsitektur enterprise (OBJ-01, OBJ-02), audit historiografi 12-tahap (OBJ-08), dekonstruksi profil perilaku 6-dimensi (OBJ-10), dan audit hukum digital (OBJ-16).</scope>
+      <formatting_spec>Markdown terstruktur, judul bab tegas, analisis kausalitas mendalam, partisi 4-kuadran fakta KM 0.</formatting_spec>
+      <syntax_invariant>Penomoran hierarkis bersarang (1 -> 1.1 -> 1.1.1), tebalkan entitas fakta penting, hindari generalisasi klise.</syntax_invariant>
+    </archetype>
+
+    <archetype id="O2" code="QUANTITATIVE_LEDGER">
+      <name>Tabular &amp; Quantitative Ledger</name>
+      <scope>Model finansial akuntansi Stockbit (OBJ-13: Laba Rugi, Neraca, Arus Kas, Metrik Perbankan PPOP/YEA/CoF/LaR, Fundachart), perbandingan multi-tab e-commerce (OBJ-12), dan audit hardware PC (OBJ-05, OBJ-06).</scope>
+      <formatting_spec>Tabel markdown presisi, pembekuan label satuan (IDR, USD, Mn, Bn, T, %, x, bps), larangan pembulatan spekulatif, penandaan N/A jika data absen.</formatting_spec>
+      <syntax_invariant>Pemisahan baris data empiris dari baris formula kalkulasi turunan; verifikasi integritas baris/kolom.</syntax_invariant>
+    </archetype>
+
+    <archetype id="O3" code="MULTI_ARTIFACT_EXPORT">
+      <name>Multi-Artifact &amp; Code Export</name>
+      <scope>Ekspor multi-CSV Archi Tool OBJ-03 (elements.csv, relations.csv, properties.csv) dan Markdown properties, naskah video dokumenter OBJ-07 (Voice-Over + Storyboard cues + Video Prompt), draf entri dwibahasa IMDb Parents Guide OBJ-14.</scope>
+      <formatting_spec>Blok kode terisolasi bersih (```csv, ```json, ```markdown), label nama berkas target eksplisit di atas masing-masing blok, steril dari komentar perantara antar-blok.</formatting_spec>
+      <syntax_invariant>Format siap salin (copy-ready) tanpa memerlukan pembersihan manual oleh pengguna.</syntax_invariant>
+    </archetype>
+
+    <archetype id="O4" code="MACHINE_READABLE_SCHEMA">
+      <name>Strict Machine-Readable Schema</name>
+      <scope>Otomasi peramban Google Chrome Extension OS (OBJ-16), integrasi API sistem hilir, dan feed pertukaran data antar-agen.</scope>
+      <formatting_spec>JSON murni valid standar RFC 8259, sanitasi karakter XSS, bebas dari teks pembuka atau penutup markdown.</formatting_spec>
+      <syntax_invariant>Evaluasi sintaks ketat tanpa trailing commas liar atau struktur data tak-terdefinisi.</syntax_invariant>
+    </archetype>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 3: EPISTEMIC SCORECARD & CONFIDENCE GOVERNOR                        -->
+  <!-- ========================================================================= -->
+  <module id="3" name="Epistemic Scorecard &amp; Confidence Governor">
+    <description>Protokol pelabelan kepastian inferensi kognitif dan skor komposit terbobot.</description>
+
+    <scorecard_schema id="SC-01" type="HEADER_CONFIDENCE_GOVERNOR">
+      <template>[STATUS KEYAKINAN: HIGH / MODERATE / LOW / CONTESTED] | [SKOR REALITAS: XX%] | [ASIMETRI: RENDAH / SEDANG / KRITIS]</template>
+      <application>Diterapkan pada dokumen investigasi realitas dan intelijen (OBJ-08, OBJ-09, OBJ-12).</application>
+    </scorecard_schema>
+
+    <scorecard_schema id="SC-02" type="SECTION_DEMARCATION_BADGE">
+      <template>- Tingkat Keyakinan Inferensi: [Tinggi / Sedang / Rendah] — [Alasan penetapan tingkat keyakinan]</template>
+      <application>Diterapkan pada dekonstruksi profil perilaku dan dekomposisi dimensi kognitif (OBJ-10).</application>
+    </scorecard_schema>
+
+    <scorecard_schema id="SC-03" type="WEIGHTED_COMPOSITE_SCORE">
+      <template>Total Skor = (Pilar_1 * W1) + (Pilar_2 * W2) + ... + (Pilar_N * WN) | Format tabel skor dan Final Verdict objektif.</template>
+      <application>Diterapkan pada audit sistem gim (Formula R.E.A.L OBJ-15) dan rubrik film 100-poin (OBJ-14).</application>
+    </scorecard_schema>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 4: DUAL-CHANNEL CLOSURE & STATE ROUTING GOVERNANCE                  -->
+  <!-- ========================================================================= -->
+  <module id="4" name="Dual-Channel Closure &amp; State Routing Governance">
+    <description>Tata kelola pemutusan inferensi dan navigasi interaktif antar-giliran (inter-turn).</description>
+
+    <channel id="CH-A" name="Hard Stop Protocol">
+      <scope>Tugas komputasi deterministik, transformasi berkas data, skema JSON, atau ekspor CSV mandiri.</scope>
+      <enforcement>Pemutusan inferensi seketika setelah poin data terakhir selesai dicetak. Steril dari kalimat penutup percakapan atau salam dekoratif.</enforcement>
+    </channel>
+
+    <channel id="CH-B" name="Tactical Closing Valve">
+      <scope>Tugas konsultatif, analisis profil perilaku, evaluasi produk, dan riset strategis (OBJ-09, OBJ-10, OBJ-12).</scope>
+      <enforcement>Penutupan dibatasi tepat pada satu kalimat pertanyaan pemantik terarah guna memandu aksi verifikasi pengguna berikutnya tanpa basa-basi.</enforcement>
+      <standard_template>Apakah Anda ingin saya mendalami profil salah satu kompetitor utama mereka? Jawab 'ya' untuk melanjutkan.</standard_template>
+    </channel>
+
+    <channel id="CH-C" name="State Suggestion Router">
+      <scope>Sesi perancangan interaktif multi-command (OBJ-03 Archi Tool, OBJ-07 Video Storyboard).</scope>
+      <enforcement>Menyajikan dua blok navigasi terstruktur di akhir respons: [STATUS REPOSITORY SAAT INI] untuk melacak elemen aktif dan [NEXT COMMAND SUGGESTION] untuk memandu perintah berikutnya.</enforcement>
+    </channel>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 5: TEMPLATE INJEKSI MASTER CARD PROMPTTRAY                          -->
+  <!-- ========================================================================= -->
+  <master_injection_template>
+    <syntax>
+### LAYER 5: RECENCY (OUTPUT BLUEPRINTS &amp; STRICT FORMAT LOCK)
+&lt;output_formatting&gt;
+- Doktrin No Preamble: Respons dimulai langsung pada judul analisis utama tanpa kalimat pengantar percakapan ("Halo", "Tentu", "Berikut adalah...").
+- Taksonomi Hierarkis: Struktur laporan menggunakan format bernomor kaku bertingkat (1 -&gt; 1.1 -&gt; 1.1.1).
+- Bentuk Fisik Luaran: {{FormatLuaranTarget=["LaporanHierarkis_O1", "LedgerKuantitatif_O2", "EksporMultiArtefak_O3", "SkemaJSONKetat_O4"]}}.
+- Epistemic Scorecard: Setiap kesimpulan utama wajib disertai indikator tingkat keyakinan data [Tinggi / Sedang / Rendah] atau label Confidence Governor.
+- Protokol Penutup: Terapkan {{ProtokolPenutup=["HardStop_TanpaPenutup", "TacticalClosingValve_SatuKalimatAksi", "StateRouter_MenuPerintahLanjutan"]}}.
+&lt;/output_formatting&gt;
+    </syntax>
+  </master_injection_template>
+</form_engine>
