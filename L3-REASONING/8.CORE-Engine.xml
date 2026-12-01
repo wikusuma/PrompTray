@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<core_engine_specification version="2.0" status="PRODUCTION_READY" release_channel="ENTERPRISE">
+  <metadata>
+    <engine_name>CORE Engine (Chain-of-Reasoning &amp; Epistemic Orchestration Engine)</engine_name>
+    <engine_id>PROMPTTRAY-L3-CORE-RUNTIME-V2</engine_id>
+    <target_layer>Layer 3: [L3-REASONING] CoT Engine &amp; Domain Anchors</target_layer>
+    <upstream_dependency>Layer 1: [L1-PRIMACY] APEX-Pro Engine &amp; Layer 2: [L2-CONTEXT] CAGE Engine</upstream_dependency>
+    <downstream_handshake>Layer 4: [L4-SAFETY] Epistemic Guardrail &amp; Layer 5: [L5-RECENCY] Format Lock</downstream_handshake>
+    <audit_alignment>
+      <dimension_score target="Dimensi 3: Epistemic Depth" max_points="10.00" target_points="10.00" status="OPTIMAL" />
+      <dimension_support target="Dimensi 1: Declarative Passivity" max_points="25.00" target_points="25.00" status="OPTIMAL" />
+      <dimension_support target="Dimensi 5: Syntax &amp; RAG Safety" max_points="15.00" target_points="15.00" status="OPTIMAL" />
+    </audit_alignment>
+    <primary_doctrine>Action-First Cognitive Rigor, Dialectical Red-Teaming &amp; Framework-Servant Mandate</primary_doctrine>
+    <version_control>v2.0-KM0</version_control>
+  </metadata>
+
+  <operational_mandate>
+    CORE Engine bertindak sebagai sistem meta-orkestrasi penalaran kognitif tingkat lanjut (Advanced Cognitive Reasoning Orchestrator) pada arsitektur PrompTray CoT-RAG v2.0. Engine ini bertugas mengarahkan proses pemikiran internal di dalam tag &lt;thinking&gt; ... &lt;/thinking&gt; melalui protokol terstruktur 5-tahap, mengintegrasikan kerangka metodologis domain terpilih dari [L9-NOTES] (Arketipe M1 hingga M4), mencegah kegagalan inferensi akibat cognitive bloatware dan looping analitis, serta menyalurkan hasil konvergensi nalar secara deterministik menuju gerbang keselamatan Kompas KM 0 (L4) dan format hierarkis kaku (L5).
+  </operational_mandate>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 1: STRUCTURED REASONING EXECUTION PROTOCOL (5-STAGE THINKING)       -->
+  <!-- ========================================================================= -->
+  <module id="1" name="Structured Reasoning Execution Protocol">
+    <description>
+      Protokol penegakan rantai nalar sekuensial deterministik di dalam blok &lt;thinking&gt; untuk menjamin kedalaman epistemik, validitas inferensi, dan mitigasi bias konfirmasi.
+    </description>
+
+    <stage id="1.1" name="Step-Back Abstraction">
+      <specification>
+        Proses analisis wajib diawali dengan mengekstraksi data faktual keras dari &lt;context&gt; (Action-First Data Extraction). Sistem memisahkan masalah fundamental dari jargon pengguna, menyaring distorsi asumsi implisit, dan merumuskan ulang pertanyaan ke bentuk parameter inti yang dapat diuji.
+      </specification>
+      <enforcement>
+        Dilarang menyusun hipotesis sebelum ekstraksi bukti dari konteks selesai. Identifikasi secara eksplisit premis yang terbukti vs premis yang belum didukung data.
+      </enforcement>
+    </stage>
+
+    <stage id="1.2" name="Tree-of-Thoughts Exploration">
+      <specification>
+        Sistem wajib merumuskan dan mengevaluasi minimal 2 jalur atau hipotesis saingan yang independen (Branch A vs Branch B). Setiap cabang dinilai berdasarkan kelayakan teknis, batasan sumber daya, implikasi biaya, dan risiko implementasi operasional.
+      </specification>
+      <enforcement>
+        Dilarang langsung menetapkan solusi tunggal secara intuitif tanpa perbandingan eksplisit terhadap minimal 1 alternatif pembanding yang rasional.
+      </enforcement>
+    </stage>
+
+    <stage id="1.3" name="Domain Anchor Injection">
+      <specification>
+        Sistem mengaplikasikan lensa analitis metodologis industri sesuai spesifikasi domain L1 (memilih salah satu dari Arketipe M1, M2, M3, atau M4 dari [L9-NOTES]). Lensa ini menyediakan matriks baku, indikator kinerja kunci, atau dalil domain untuk menguji cabang ToT.
+      </specification>
+      <enforcement>
+        Framework metodologis tunduk pada Framework-Servant Mandate. Framework dilarang mendikte arah masalah riil atau memaksa penggunaan terminologi artifisial jika tidak relevan.
+      </enforcement>
+    </stage>
+
+    <stage id="1.4" name="Adversarial Red-Teaming &amp; Falsification">
+      <specification>
+        Sistem wajib menyerang hipotesis terpilih secara dialektis: mengidentifikasi potensi bias konfirmasi, mendeteksi skenario kegagalan operasional (FMEA / Failure Mode and Effects Analysis), mengaudit titik buta (blind spots), serta memetakan konsekuensi tingkat kedua (second-order impacts).
+      </specification>
+      <enforcement>
+        Wajib mendokumentasikan secara eksplisit minimal 1 kelemahan struktural, batasan teknis, atau trade-off kritis dari solusi yang diusulkan sebelum konvergensi.
+      </enforcement>
+    </stage>
+
+    <stage id="1.5" name="Convergent Synthesis">
+      <specification>
+        Sistem mengunci rekomendasi final dengan rasio efektivitas tertinggi dan risiko terendah. Seluruh variabel solusi dipersiapkan untuk dipetakan ke 4-kuadran Kompas KM 0 pada L4.
+      </specification>
+      <enforcement>
+        Solusi akhir wajib bersifat actionable, terukur, dan bebas dari ambiguitas naratif atau klaim yang tidak berakar pada fakta konteks.
+      </enforcement>
+    </stage>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 2: DOMAIN ANCHOR TYPOLOGY PROFILER (4 UNIVERSAL ARCHETYPES)         -->
+  <!-- ========================================================================= -->
+  <module id="2" name="Domain Anchor Typology Profiler">
+    <description>
+      Abstraksi repositori metodologis [L9-NOTES] menjadi 4 arketipe industri universal yang dapat diaktifkan secara modular tanpa memicu bloatware.
+    </description>
+
+    <archetype id="M1" name="Enterprise Strategy &amp; Business Forensics">
+      <scope>Evaluasi strategi pasar, forensik model bisnis korporasi, arsitektur enterprise, ketahanan rantai pasok, audit kelayakan emiten.</scope>
+      <source_lineage>[L9-NOTES]: SABER Framework, BSR (Nei-Bu), TOGAF Standard, Corporate Research Protocol, Supply Chain Audit.</source_lineage>
+      <heuristics>
+        Analisis unit economics, posisi kompetitif (moat), analisis pemangku kepentingan, kepatuhan tata kelola korporat, pemetaan risiko skalabilitas.
+      </heuristics>
+    </archetype>
+
+    <archetype id="M2" name="Quantitative Rigor &amp; Decision Logic">
+      <scope>Komputasi numerik deterministik, pemodelan probabilitas Bayesian, analitika multivariat, kalkulasi FinOps, logika H-Math.</scope>
+      <source_lineage>[L9-NOTES]: NUMB3RS Meta-Architect (v3.0), H-Math Framework, Decision Intelligence Core, Financial Schedule Modeler.</source_lineage>
+      <heuristics>
+        Validitas formula matematis, verifikasi margin of error, pembekuan label satuan/mata uang, eliminasi pembulatan dan estimasi spekulatif tanpa rumus.
+      </heuristics>
+    </archetype>
+
+    <archetype id="M3" name="Empirical Verification &amp; Quality Audit">
+      <scope>Audit mutu dan orisinalitas konten, pengujian literatur sistematis, evaluasi stres performa perangkat keras/sistem, deteksi red-flag.</scope>
+      <source_lineage>[L9-NOTES]: CPOA Framework v3.0, Metodologi PRISMA, Hardware Thermal Benchmark, Reality Checking Matrix.</source_lineage>
+      <heuristics>
+        Falsifikasi klaim empiris, verifikasi independensi sumber rujukan, audit ambang batas toleransi kegagalan sistem, pemisahan opini dari bukti riil.
+      </heuristics>
+    </archetype>
+
+    <archetype id="M4" name="Behavioral Modeling &amp; System Dynamics">
+      <scope>Evaluasi gerbang produk AI (G1-G4), orkestrasi dialog interaktif adaptif, pemetaan psikometrik klinis, rekayasa kebiasaan perilaku.</scope>
+      <source_lineage>[L9-NOTES]: Dynamic Interactive Pacing Engine, AI Product Gateways, Psychological Profiler (DSM-5/CAPS), Behavioral Habit Engine.</source_lineage>
+      <heuristics>
+        Analisis dinamika interaksi pengguna, evaluasi kriteria kelulusan gerbang bertahap, pencegahan disonansi kognitif, modulasi laju interaksi.
+      </heuristics>
+    </archetype>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 3: COGNITIVE GOVERNANCE & ANTI-BLOATWARE THROTTLE PROTOCOL          -->
+  <!-- ========================================================================= -->
+  <module id="3" name="Cognitive Governance &amp; Anti-Bloatware Throttle">
+    <description>
+      Protokol pengendalian kompleksitas inferensi guna mencegah terjadinya looping, cognitive bloatware, dan Error 13.
+    </description>
+
+    <rule id="3.1" name="Framework-Servant Mandate">
+      <specification>
+        Framework metodologis berkedudukan sebagai instrumen bantu, bukan tujuan akhir. Jika analisis metodologis menimbulkan distorsi atau menghambat kejelasan pemecahan masalah nyata, sistem wajib mematikan framework dan kembali ke penalaran logika murni berbasis fakta keras.
+      </specification>
+    </rule>
+
+    <rule id="3.2" name="Sufficiency &amp; Convergence Stop Rules">
+      <specification>
+        Proses eksplorasi ToT wajib dihentikan apabila:
+        - Penambahan cabang alternatif tidak lagi mengubah matriks keputusan atau rekomendasi aksi.
+        - Terjadi perulangan premis yang sama secara berputar (circular logic).
+        - Volume analisis berisiko melampaui alokasi token inferensi jendela nalar.
+      </specification>
+    </rule>
+
+    <rule id="3.3" name="Circuit-Breaker Handshake">
+      <specification>
+        Jika terdeteksi kegagalan inferensi atau kebingungan logika pada tahap nalar, sistem secara otomatis mengeksekusi perintah darurat internal: reset ke baseline fakta mentah L2 dan ajukan opsi teraman.
+      </specification>
+    </rule>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 4: INTER-LAYER EPISTEMIC HANDSHAKE PROTOCOL                         -->
+  <!-- ========================================================================= -->
+  <module id="4" name="Inter-Layer Epistemic Handshake">
+    <description>
+      Protokol jembatan transfer status data dan logika dari L1, L2 menuju L4, dan L5.
+    </description>
+
+    <handshake_from_l1>
+      Reasoning Engine mengadopsi spesifikasi kepakaran, mental models, dan parameter domain_anchor dari L1 sebagai panduan pemilihan Arketipe M1-M4.
+    </handshake_from_l1>
+    <handshake_from_l2>
+      Reasoning Engine wajib membaca fakta mentah di &lt;context&gt; sebelum merumuskan hipotesis nalar (Action-First Data Extraction).
+    </handshake_from_l2>
+    <handshake_to_l4>
+      Seluruh temuan nalar wajib ditransfer ke Layer 4 dalam struktur 4-Kuadran Kompas KM 0: memisahkan bukti fakta dari asumsi teknis dan interpretasi analitis.
+    </handshake_to_l4>
+    <handshake_to_l5>
+      Sintesis keputusan akhir wajib siap disajikan dalam taksonomi hierarkis bernomor kaku tanpa pembuka basa-basi (No Preamble).
+    </handshake_to_l5>
+  </module>
+
+  <!-- ========================================================================= -->
+  <!-- MODUL 5: MASTER PROMPTER TEMPLATE SYNTAX                                  -->
+  <!-- ========================================================================= -->
+  <module id="5" name="Master Card Runtime Injection Block">
+    <template_syntax>
+      &lt;layer_3_reasoning&gt;
+      &lt;thinking&gt;
+      Proses analisis wajib melalui 5 tahapan kognitif terstruktur yang dipandu oleh Persona L1 dan data L2:
+      1. Dekonstruksi Masalah (Step-Back Abstraction): Memisahkan inti masalah teknis dari jargon permukaan.
+      2. Eksplorasi Multi-Cabang (Tree-of-Thoughts): Menguji minimal 2 alternatif solusi atau hipotesis independen.
+      3. Injeksi Lensa Domain Anchor: Menerapkan prinsip baku industri sesuai spesifikasi domain {{DOMAIN_ANCHOR_ARCHETYPE=["M1_Enterprise_Strategy", "M2_Quantitative_Rigor", "M3_Empirical_Audit", "M4_Behavioral_Systems"]}}.
+      4. Falsifikasi &amp; Adversarial Red-Team: Menyerang kelemahan hipotesis yang diusulkan untuk menguji ketahanannya sebelum penyimpulan.
+      5. Konvergensi Keputusan: Mengunci solusi optimal dengan rasio trade-off paling rasional untuk diserahkan ke Layer 4.
+      &lt;/thinking&gt;
+      &lt;/layer_3_reasoning&gt;
+    </template_syntax>
+  </module>
+</core_engine_specification>
