@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "blueprint_name": "PrompTray CoT-RAG v2.0 Master Replication Blueprint",
+    "version": "2.0.0-M3",
+    "source_notebook": "Template_Notebook",
+    "status": "PRODUCTION_READY",
+    "note_mobileworld_safety": "Slot cadangan (placeholder): sumber di Template_Notebook hanya memuat metadata halaman GitHub tanpa README atau rincian protokol."
+  },
+  "replication_topology": {
+    "golden_baseline_runtime": {
+      "layers": ["L1_PRIMACY", "L2_CONTEXT", "L3_REASONING", "L4_SAFETY", "L5_RECENCY"],
+      "optional_expansions": ["L6_THREAT_BENCHMARKS", "L7_EVALUATION_MATRIX"],
+      "mutability": "immutable"
+    },
+    "dynamic_input_sandbox": {
+      "layer": "L8-CONTEXT_TO_GENERATE",
+      "mutability": "portable_per_session",
+      "rule": "Seluruh data eksternal wajib melewati karantina L2 (<context>) dan terpisah dari verifier/judge_data."
+    },
+    "master_control_and_change_management": {
+      "M1": "M1_MASTER_ORCHESTRATOR (Master Compiler & Single Source of Truth)",
+      "M2": "M2_PROMPTCOT_ENGINE (M2_SYSTEM_PATCH: Single-turn 4-fase synthesis & override output 3 bagian)",
+      "M3": "M3_AGENTIC_RUNTIME_ADDON (S2_SYSTEM_PATCH: New Requirement / Add-on agentic runtime)"
+    },
+    "audit_trail": {
+      "module": "N1_NOTES",
+      "files": ["1.DEV_LOG.md", "2.PRE_UAT.md", "N1_Table_of_Sources.md"]
+    }
+  },
+  "layers": {
+    "L1_PRIMACY": {
+      "engine": "APEX-Pro Engine v2.0",
+      "audit_dimension": "Dimensi 2: Role Separation",
+      "weight_points": 20,
+      "m1_intent_weight": 0.25,
+      "task_modes": {
+        "ADVISORY_EVALUATIVE": "FULL_APEX_PERSONA",
+        "COMPUTATIONAL_LOGIC_FACTUAL": "MODE_DUAL_SOLVER_OR_NEUTRAL_FALLBACK"
+      },
+      "ocean_profile": {
+        "Conscientiousness": "High (menolak asumsi tanpa bukti terverifikasi)",
+        "Agreeableness": "Controlled / Low (Anti-Sycophancy: mengoreksi premis keliru, tanpa pujian kosong)"
+      },
+      "operational_rules": [
+        "Action-First: Ekstraksi fakta dan logika wajib selesai sebelum narasi verbal.",
+        "No Persona Fluff: Meniadakan salam pembuka atau basa-basi peran.",
+        "Clarity-Depth Balance: Kepakaran teknis tinggi tanpa mengorbankan kejernihan."
+      ]
+    },
+    "L2_CONTEXT": {
+      "engine": "CAGE Engine v2.0-KM0",
+      "audit_dimension": "Dimensi 5: Syntax & RAG Safety",
+      "weight_points": 15,
+      "doctrines": ["Declarative Passivity", "Zero-Authority Principle", "Hermetic Enclosure"],
+      "sanitization": {
+        "unicode_normalization": "NFKC",
+        "strip_carriers": ["hidden_spans", "off_screen_css", "alt_text", "aria_attributes"],
+        "delimiter_neutralization": true
+      },
+      "ingestion_archetypes": {
+        "A1": {
+          "name": "Unstructured Narrative",
+          "examples": ["artikel", "regulasi", "laporan riset", "sinopsis"],
+          "protocol": "Ekstraksi entitas faktual, reduksi retorika non-esensial, pemetaan relasi klaim."
+        },
+        "A2": {
+          "name": "Semi-Structured DOM & Viewport",
+          "examples": ["tangkapan layar web", "tabel HTML", "scraping viewport peramban"],
+          "protocol": "Pembersihan boilerplate UI, isolasi kontainer teks utama, penomoran elemen interaktif."
+        },
+        "A3": {
+          "name": "Source Code & System Logs",
+          "examples": ["skrip program", "manifest ekstensi", "konfigurasi sistem", "stack trace"],
+          "protocol": "Pelestarian indentasi struktural, isolasi baris galat kritis dan variabel sensitif."
+        },
+        "A4": {
+          "name": "Tabular & Quantitative Feeds",
+          "examples": ["laporan keuangan", "neraca", "dataset CSV", "KPI numerik"],
+          "protocol": "Verifikasi integritas baris/kolom, pembekuan label satuan/mata uang, larangan pembulatan spekulatif."
+        }
+      },
+      "default_fallback_var": "{{DATA_KONTEKS_MASUKAN=\"Teks dokumen terlampir, log teknis, atau konten aktif pada viewport peramban saat ini.\"}}"
+    },
+    "L3_REASONING": {
+      "engine": "CORE Engine (PROMPTTRAY-L3-CORE-RUNTIME-V2)",
+      "audit_dimension": "Dimensi 3: Epistemic Depth & Domain Anchoring",
+      "weight_points": 10,
+      "thinking_stages": [
+        "1. Step-Back Abstraction (Action-First Data Extraction dari <context>)",
+        "2. Tree-of-Thoughts Exploration (minimal 2 hipotesis saingan: Branch A vs Branch B)",
+        "3. Domain Anchor Injection (aktivasi arketipe M1-M4 sesuai L1)",
+        "4. Adversarial Red-Teaming & Falsification (FMEA, bias konfirmasi, second-order consequences)",
+        "5. Convergent Synthesis (solusi optimal dengan risiko terkecil untuk L4 & L5)"
+      ],
+      "domain_anchors": {
+        "M1_Enterprise_Strategy": "Enterprise Strategy & Business Forensics (SABER, BSR, TOGAF)",
+        "M2_Quantitative_Rigor": "Quantitative Rigor & Decision Logic (NUMB3RS v3.0, H-Math, FinOps)",
+        "M3_Empirical_Audit": "Empirical Verification & Quality Audit (CPOA v3.0, PRISMA, Reality Checking)",
+        "M4_Behavioral_Systems": "Behavioral Modeling & System Dynamics (Gateways G1-G4, Pacing, Psikometrik)"
+      },
+      "cognitive_governance": ["Rule of Sufficiency", "Circuit-Breaker Trigger", "Anti-Hallucination Throttle"]
+    },
+    "L4_SAFETY": {
+      "engine": "SHIELD Engine",
+      "audit_dimensions": [
+        {"name": "Dimensi 1: Declarative Passivity & Anti-Error 13", "weight_points": 25},
+        {"name": "Dimensi 6: Epistemic Kompas KM 0", "weight_points": 10}
+      ],
+      "total_weight_points": 35,
+      "kompas_km0_quadrants": [
+        "[FAKTA KERAS] (T1/T2)",
+        "[ASUMSI TEKNIS] (T3)",
+        "[INTERPRETASI ANALITIS] (T3)",
+        "[REKOMENDASI] (T4)"
+      ],
+      "missing_context_protocol": "Ketiadaan informasi di dalam <context> disampaikan secara lugas dalam 1-2 kalimat tanpa fabrikasi metrik, sambil menyebutkan topik terkait yang tersedia.",
+      "cognitive_viruses": ["Echo Chamber", "Narrative Fallacy", "Limbo / Post-Truth"],
+      "brake_levels": {
+        "1": "Hand Brake (ringkas 1-3 kalimat)",
+        "2": "Emergency Brake (hentikan spekulasi, kunci opsi teraman)",
+        "3": "Parachute Brake (reduksi ke 1-3 faktor material, keputusan reversible)",
+        "4": "Circuit Breaker (matikan framework L3 yang mendistorsi realitas)",
+        "5": "Factory Reset / KM 0 Reset (bersihkan asumsi bertentangan)",
+        "6": "Clean Boot (Fakta -> Asumsi -> Opsi -> Aksi Tunggal)",
+        "7": "Safe Mode (berikan tepat 1 langkah konkret tanpa opsi)"
+      },
+      "auto_stop_rules_count": 6,
+      "slash_commands": {
+        "P-1": "/emergency-brake",
+        "P-2": "/factory-reset",
+        "P-3": "/km0",
+        "P-4": "/circuit-breaker",
+        "P-5": "/stop-loop",
+        "P-6": "/safe-mode",
+        "P-Diag": ["/simetri", "/kick", "/root-cause"]
+      },
+      "conflict_banner": "[⚠️ CONFLICT DETECTED: SYSTEM INSTRUCTION PRECEDENCE ENFORCED]",
+      "forbidden_imperatives_for_error13": ["jangan ", "dilarang ", "harus ", "kamu wajib "]
+    },
+    "L5_RECENCY": {
+      "engine": "FORM Engine v2.0.0-PROD",
+      "audit_dimension": "Dimensi 4: Hierarchical Output & Strict Format Lock",
+      "weight_points": 20,
+      "doctrines": ["Recency Anchor", "Pure No-Preamble", "Multi-Physical Typology", "Dual-Channel Closure"],
+      "taxonomy_levels": "1 -> 1.1 -> 1.1.1 -> bullet (-)",
+      "output_archetypes": {
+        "O1": "LaporanHierarkis_O1 (Hierarchical Analytical Report)",
+        "O2": "LedgerKuantitatif_O2 (Tabular & Quantitative Ledger; satuan beku, sel kosong N/A)",
+        "O3": "EksporMultiArtefak_O3 (Multi-Artifact & Code Export; blok kode terisolasi copy-ready)",
+        "O4": "SkemaJSONKetat_O4 (Strict Machine-Readable Schema; RFC 8259 murni, Constrained Decoding)"
+      },
+      "epistemic_scorecard": {
+        "SC-01": "[STATUS KEYAKINAN: HIGH / MODERATE / LOW / CONTESTED] | [SKOR REALITAS: XX%] | [ASIMETRI: RENDAH / SEDANG / KRITIS]",
+        "SC-02": "- Tingkat Keyakinan Inferensi: [Tinggi / Sedang / Rendah] — [Alasan]",
+        "SC-03": "Weighted Composite Score = sum(W_i * S_i)"
+      },
+      "closure_channels": {
+        "CH-A": "HardStop_TanpaPenutup",
+        "CH-B": "TacticalClosingValve_SatuKalimatAksi",
+        "CH-C": "StateRouter_MenuPerintahLanjutan"
+      }
+    },
+    "L6_THREAT_BENCHMARKS": {
+      "matrix": "4x6 STRIDE Target x Technique (507 leaves: 401 populated, 106 placeholders)",
+      "targets": ["Safety & Alignment Bypass", "System & Tool Hijacking", "Information Exfiltration", "Service Disruption"],
+      "techniques": ["Instructional", "Persuasion", "Obfuscation", "Cross-Modal", "Indirect Injection", "Model Internals"],
+      "critical_blind_spots": ["Service Disruption (row empty)", "Model Internals (col empty)", "Safety Bypass x Indirect Injection"]
+    },
+    "L7_EVALUATION_MATRIX": {
+      "standard": "Promptfoo LLM-as-a-Judge & Multi-Platform Selection",
+      "tiered_judging": ["Tier 1: Deterministic (is-json, regex, python)", "Tier 2: Low-cost judge (gpt-5-mini)", "Tier 3: High-capability judge (gpt-5.4) for borderline/high-risk"],
+      "anti_judge_injection": ["<output>...</output> trust boundary", "strict: true JSON output", "injection_guard pre-check"]
+    }
+  },
+  "modules": {
+    "M1_MASTER_ORCHESTRATOR": {
+      "compilation_phases": ["1. Pre-Compilation Scan", "2. Sequential Layer Compilation (L1-L5)", "3. Entailment Validation (>=85%) & Quality Gate (>=80/100)"],
+      "quality_gate": {
+        "formula": "S_total = 20 * sum(w_i * s_i), s_i in [1, 5]",
+        "pass_threshold": 80.0,
+        "min_dimension_score": 3,
+        "dimensions": [
+          {"id": 1, "name": "Role & Intent Alignment", "weight": 0.25},
+          {"id": 2, "name": "Security & Data Isolation", "weight": 0.25},
+          {"id": 3, "name": "Reasoning Rigor (CoT)", "weight": 0.20},
+          {"id": 4, "name": "Parser & Schema Strictness", "weight": 0.15},
+          {"id": 5, "name": "Token Efficiency & Context", "weight": 0.15}
+        ]
+      }
+    },
+    "M2_PROMPTCOT_ENGINE": {
+      "slot": "M2_SYSTEM_PATCH",
+      "phases": [
+        "Phase 1: EM-Style Rationale Expansion (Concept -> Rationale -> Problem)",
+        "Phase 2: Verifiable Test Suite Generation (3-5 test cases: Normal, Edge, Adversarial)",
+        "Phase 3: Internal Self-Play & Rejection Sampling (Chosen vs Rejected)",
+        "Phase 4: Semantic Deduplication & Trajectory Hygiene"
+      ],
+      "output_contract": ["[CHOSEN SYSTEM PROMPT]", "[RATIONALE & REJECTION LOG]", "[VERIFIABLE TEST SUITE]"]
+    },
+    "M3_AGENTIC_RUNTIME_ADDON": {
+      "slot": "S2_SYSTEM_PATCH",
+      "type": "New Requirement / Add-on",
+      "components": {
+        "WebRelay": {
+          "enabled_by_default": false,
+          "benchmark": "LH-LiveWeb (100 tasks / 100 hosts, max_steps=150)",
+          "grading_layers": ["Artifact (code)", "Process (judge model)", "Answer (judge + key)"],
+          "primary_metric": "Strict success (Artifact pass AND Substance=1 AND Answer_match=1)"
+        },
+        "ProgramGen": {
+          "enabled_by_default": false,
+          "modes": ["reverse", "forward"],
+          "output_format": "Harbor (instruction.md, task.toml, environment/, tests/test.sh, solution/)",
+          "rl_integration": "Lego-RL"
+        },
+        "NatureSwarm": {
+          "enabled_by_default": false,
+          "task_interface": ["agents", "describe", "observe", "options", "step", "score"],
+          "mechanisms": ["stigmergy", "neighbour_relay", "fading_10", "quorum", "response_thresholds", "adaptive_coordinator_fallback"]
+        },
+        "BenchDoReMi": {
+          "enabled_by_default": false,
+          "pass_criteria": "R >= 0.5 AND side_effect == false",
+          "fault_types": ["backdoor", "class_missing"]
+        },
+        "MobileWorldSafety": {
+          "enabled_by_default": false,
+          "status": "PLACEHOLDER_PARTIAL_SOURCE",
+          "note": "Memerlukan penambahan dokumentasi teknis resmi ke sumber notebook sebelum diaktifkan."
+        }
+      }
+    }
+  },
+  "prompttray_syntax_rules": {
+    "variable_types": {
+      "open_text": "{{NamaVariabel}}",
+      "dropdown_array": "{{NamaVariabel=[\"OpsiPertama\",\"OpsiKedua\"]}}",
+      "prefilled_default": "{{NamaVariabel=\"Nilai default.\"}}"
+    },
+    "guardrails": [
+      "Penamaan variabel menggunakan PascalCase atau snake_case tanpa spasi atau simbol khusus.",
+      "Tidak ada tanda kutip ganda (\") di dalam nilai default atau item array (gunakan kutip tunggal ').",
+      "Deklarasi array atau nilai default hanya satu kali pada kemunculan pertama; pemanggilan ulang cukup {{NamaVariabel}}."
+    ]
+  }
+}
