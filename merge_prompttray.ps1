@@ -1,9 +1,10 @@
 $SOURCE_DIR = "D:\workspaces\github\wikusuma\PrompTray"
-$OUTPUT_FILE = Join-Path $SOURCE_DIR "CAPSULATED_PROMPTTRAY_MASTER_KNOWLEDGE_MERGED.md"
+$OUTPUT_FILE = Join-Path $SOURCE_DIR "COMPOUND_MASTER_NOTEBOOK_KNOWLEDGE.md"
 $EXCLUDE_ARCHIVE = $false
 
 $SKIP_DIRS = @(".git", "__pycache__", "node_modules")
 $SKIP_FILES = @(
+    "COMPOUND_MASTER_NOTEBOOK_KNOWLEDGE.md",
     ".gitignore",
     "merge_prompttray.py",
     "merge_prompttray.ps1",
@@ -22,8 +23,7 @@ $LAYER_ORDER = @(
     "L9-INSTRUCTIONS",
     "M1-MASTER_INSTRUCTION",
     "M2-MASTER_PATCH",
-    "M3_NEW_REQ_ADD_ON",
-    "N10-LOGS"
+    "M3_NEW_REQ_ADD_ON"
 )
 
 function Get-LangByExt([string]$ext) {
